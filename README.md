@@ -1,3 +1,17 @@
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=280&section=header&text=Shiv%20Patel&fontSize=80&fontColor=ffffff&fontAlignY=40&desc=AI%20%2F%20ML%20Engineer%20%E2%80%A2%20LLMs%20%E2%80%A2%20Generative%20AI%20%E2%80%A2%20Agents&descAlignY=62&descSize=22&animation=twinkling&stroke=36BCF7&strokeWidth=1" width="100%"/>
+
+<p align="center">
+  <a href="https://github.com/Shiv-D-Coder">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=900&height=60&lines=Building+LLM+apps+%26+AI+Agents;RAG+%E2%80%A2+MCP+%E2%80%A2+LangChain+%E2%80%A2+CrewAI;Machine+Learning+%7C+Deep+Learning+%7C+NLP;Turning+data+into+intelligent+products" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Shiv-D-Coder&label=Profile%20Views&color=36BCF7&style=for-the-badge" alt="Profile views" />
+  <a href="https://github.com/Shiv-D-Coder?tab=followers"><img src="https://img.shields.io/github/followers/Shiv-D-Coder?label=Followers&style=for-the-badge&color=36BCF7&labelColor=0f2027" alt="Followers" /></a>
+  <a href="https://github.com/Shiv-D-Coder?tab=repositories"><img src="https://img.shields.io/github/stars/Shiv-D-Coder?affiliations=OWNER&label=Stars&style=for-the-badge&color=36BCF7&labelColor=0f2027" alt="Stars" /></a>
+</p>
+
 <p align="center">
   <img width="100%" src="assets/terminal.svg" alt="Animated terminal: Shiv Patel, AI / ML Engineer, focused on LLMs, RAG, AI agents, MCP and deep learning" />
 </p>
@@ -7,45 +21,7 @@
   <a href="https://medium.com/@Shiv-D-Coder"><img alt="Medium" src="https://img.shields.io/badge/Medium-0d1117?style=for-the-badge&logo=medium&logoColor=a78bfa" /></a>
   <a href="https://twitter.com/shivpatel121596"><img alt="X / Twitter" src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=36bcf7" /></a>
   <a href="mailto:shivtheworld@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=a78bfa" /></a>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Shiv-D-Coder&label=VIEWS&color=0d1117&style=for-the-badge" />
 </p>
-
-## About Me
-
-<p align="center">
-  <img width="100%" src="assets/about.svg" alt="About me: building LLM apps, RAG pipelines and multi-agent systems; shipping MCP tools; grounded in ML, deep learning and NLP; writing on Medium" />
-</p>
-
-<details>
-<summary><b>What I work on</b></summary>
-<br/>
-
-- **LLM applications** that answer from your own documents, using retrieval-augmented generation (RAG) and vector search
-- **Multi-agent systems** with CrewAI and LangGraph that research, plan and act
-- **MCP servers and tools** that connect models to Gmail, Google Drive and other real data
-- **Classic ML and deep learning** for prediction, classification and NLP
-
-</details>
-
-<details>
-<summary><b>Currently exploring</b></summary>
-<br/>
-
-- Fine-tuning open models (Llama, Mistral) for specific tasks
-- Cutting LLM cost and latency: caching, compact prompt formats, smaller models
-- Evaluating LLM output and building agents that can be trusted
-
-</details>
-
-<details>
-<summary><b>How I like to work</b></summary>
-<br/>
-
-- Start from the problem, then pick the smallest model that solves it
-- Ship a working version early and measure it
-- Write up what I learn so others can skip the hard parts
-
-</details>
 
 ## Tech Stack
 
@@ -149,3 +125,42 @@
 <p align="center">
   <a href="https://medium.com/@Shiv-D-Coder"><img alt="Follow me on Medium" src="https://img.shields.io/badge/Follow%20me%20on%20Medium-%40Shiv--D--Coder-0d1117?style=for-the-badge&logo=medium&logoColor=a78bfa&labelColor=161b22" height="36" /></a>
 </p>
+
+## About Me
+
+<p align="center">
+  <img width="100%" src="assets/about.svg" alt="About me: building LLM apps, RAG pipelines and multi-agent systems; shipping MCP tools; grounded in ML, deep learning and NLP; writing on Medium" />
+</p>
+
+<details>
+<summary><b>What I work on</b></summary>
+<br/>
+
+- **LLM applications** that answer from your own documents, using retrieval-augmented generation (RAG) and vector search
+- **Multi-agent systems** with CrewAI and LangGraph that research, plan and act
+- **MCP servers and tools** that connect models to Gmail, Google Drive and other real data
+- **Classic ML and deep learning** for prediction, classification and NLP
+
+</details>
+
+<details>
+<summary><b>Currently exploring</b></summary>
+<br/>
+
+- Fine-tuning open models (Llama, Mistral) for specific tasks
+- Cutting LLM cost and latency: caching, compact prompt formats, smaller models
+- Evaluating LLM output and building agents that can be trusted
+
+</details>
+
+<details>
+<summary><b>How I like to work</b></summary>
+<br/>
+
+- Start from the problem, then pick the smallest model that solves it
+- Ship a working version early and measure it
+- Write up what I learn so others can skip the hard parts
+
+</details>
+
+<p align="center"><i>⭐ If you like any of my projects, drop a star — it keeps me building!</i></p>
