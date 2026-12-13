@@ -106,14 +106,14 @@ def terminal(posts, stats):
         ("cmd", "whoami", None),
         ("out", "Shiv Patel  //  AI / ML Engineer", CYAN),
         ("cmd", "cat focus.txt", None),
-        ("out", "LLMs  |  RAG  |  AI Agents  |  MCP  |  Deep Learning", VIOLET),
-        ("cmd", "python train.py --model shiv-v2", None),
+        ("out", "Voice AI  |  Video Generation  |  Fine-tuning  |  LLMs  |  Agents", VIOLET),
+        ("cmd", "python finetune.py --base llama-3-8b --method lora", None),
         ("bar", ("epoch 1/3", "loss 0.842", 0.45), None),
         ("bar", ("epoch 2/3", "loss 0.317", 0.75), None),
         ("bar", ("epoch 3/3", "loss 0.051  converged", 1.0), None),
         ("cmd", 'ask "what are you building?"', None),
-        ("out", "> Retrieval pipelines, multi-agent systems and MCP tools", GREEN),
-        ("out", "  that turn messy data into useful answers.", GREEN),
+        ("out", "> Real-time voice agents, text-to-video pipelines and", GREEN),
+        ("out", "  fine-tuned models that are built for one job, done well.", GREEN),
         ("cmd", "gh profile --stats", None),
         ("out", f"repos {repos}   |   stars {stars}   |   followers {followers}", CYAN),
         ("cmd", "medium --latest", None),
@@ -200,9 +200,9 @@ def about():
         for i, (x, y) in enumerate(nodes))
 
     lines = [
-        ("Building", "LLM apps, RAG pipelines and multi-agent systems"),
-        ("Shipping", "MCP tools that connect models to real data"),
-        ("Grounded in", "machine learning, deep learning and NLP"),
+        ("Building", "real-time voice agents that listen and speak"),
+        ("Creating", "video generation pipelines with diffusion models"),
+        ("Fine-tuning", "open LLMs with LoRA for focused tasks"),
         ("Writing", "about practical AI engineering on Medium"),
     ]
     tx = 360
@@ -217,7 +217,7 @@ def about():
             f'<tspan fill="{MUTED}"> {escape(v)}</tspan></text></g>')
 
     chips, cx = [], tx
-    for i, label in enumerate(["LLMs", "RAG", "Agents", "MCP", "Deep Learning", "NLP"]):
+    for i, label in enumerate(["Voice AI", "Video Gen", "Fine-tuning", "LLMs", "Agents"]):
         w = len(label) * 8.5 + 24
         c = [CYAN, VIOLET, GREEN][i % 3]
         chips.append(
@@ -226,7 +226,7 @@ def about():
             f'<text x="{cx + w / 2}" y="299" text-anchor="middle" fill="{c}" font-family="{MONO}" font-size="13">{label}</text></g>')
         cx += w + 10
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="About Shiv Patel: builds LLM apps, RAG pipelines, multi-agent systems and MCP tools">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="About Shiv Patel: builds voice AI, video generation pipelines and fine-tuned LLMs">
 <defs>
   <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="{CYAN}"/><stop offset="1" stop-color="{VIOLET}"/></linearGradient>
   <radialGradient id="glow" cx="0.2" cy="0.5" r="0.5"><stop offset="0" stop-color="{CYAN}" stop-opacity="0.10"/><stop offset="1" stop-color="{BG}" stop-opacity="0"/></radialGradient>
@@ -237,7 +237,7 @@ def about():
 {"".join(pulses)}
 {node_svg}
 <text x="{tx}" y="56" font-family="{MONO}" font-size="13" letter-spacing="3" fill="{CYAN}">ABOUT ME</text>
-<text x="{tx}" y="92" font-family="{SANS}" font-size="23" font-weight="700" fill="{TEXT}">I build systems that read, reason and act.</text>
+<text x="{tx}" y="92" font-family="{SANS}" font-size="23" font-weight="700" fill="{TEXT}">I build AI that speaks, sees and creates.</text>
 {"".join(rows)}
 {"".join(chips)}
 </svg>

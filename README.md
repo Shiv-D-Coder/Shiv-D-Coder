@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/Shiv-D-Coder">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=900&height=60&lines=Building+LLM+apps+%26+AI+Agents;RAG+%E2%80%A2+MCP+%E2%80%A2+LangChain+%E2%80%A2+CrewAI;Machine+Learning+%7C+Deep+Learning+%7C+NLP;Turning+data+into+intelligent+products" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=900&height=60&lines=Building+Voice+AI+%26+Video+Generation;Fine-tuning+LLMs+%E2%80%A2+LoRA+%E2%80%A2+Diffusion;AI+Agents+%7C+Multimodal+AI+%7C+LLMs;Turning+data+into+intelligent+products" alt="Typing SVG" />
   </a>
 </p>
 
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="assets/terminal.svg" alt="Animated terminal: Shiv Patel, AI / ML Engineer, focused on LLMs, RAG, AI agents, MCP and deep learning" />
+  <img width="100%" src="assets/terminal.svg" alt="Animated terminal: Shiv Patel, AI / ML Engineer, focused on voice AI, video generation, fine-tuning, LLMs and agents" />
 </p>
 
 <p align="center">
@@ -52,9 +52,23 @@
   <a href="https://www.langchain.com/langgraph" target="_blank"><img src="https://cdn.simpleicons.org/langgraph/8b949e" alt="LangGraph" title="LangGraph" width="40" height="40"/></a>&nbsp;
   <a href="https://www.llamaindex.ai" target="_blank"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/llamaindex-color.svg" alt="LlamaIndex" title="LlamaIndex" width="40" height="40"/></a>&nbsp;
   <a href="https://www.crewai.com" target="_blank"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/crewai-color.svg" alt="CrewAI" title="CrewAI" width="40" height="40"/></a>&nbsp;
-  <a href="https://modelcontextprotocol.io" target="_blank"><img src="https://cdn.simpleicons.org/modelcontextprotocol/8b949e" alt="Model Context Protocol" title="Model Context Protocol (MCP)" width="40" height="40"/></a>&nbsp;
   <a href="https://ollama.com" target="_blank"><img src="https://cdn.simpleicons.org/ollama/8b949e" alt="Ollama" title="Ollama" width="40" height="40"/></a>&nbsp;
   <a href="https://groq.com" target="_blank"><img src="assets/icons/groq.svg" alt="Groq" title="Groq" width="40" height="40"/></a>
+</p>
+</details>
+
+<details open>
+<summary><b>Voice, Video and Fine-tuning</b></summary>
+<br/>
+<p align="left">
+  <a href="https://elevenlabs.io" target="_blank"><img src="https://cdn.simpleicons.org/elevenlabs/8b949e" alt="ElevenLabs" title="ElevenLabs" width="40" height="40"/></a>&nbsp;
+  <a href="https://stability.ai" target="_blank"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/stability-color.svg" alt="Stability AI" title="Stability AI" width="40" height="40"/></a>&nbsp;
+  <a href="https://www.comfy.org" target="_blank"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/comfyui-color.svg" alt="ComfyUI" title="ComfyUI" width="40" height="40"/></a>&nbsp;
+  <a href="https://runwayml.com" target="_blank"><img src="assets/icons/runway.svg" alt="Runway" title="Runway" width="40" height="40"/></a>&nbsp;
+  <a href="https://openai.com/sora" target="_blank"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/sora-color.svg" alt="Sora" title="Sora" width="40" height="40"/></a>&nbsp;
+  <a href="https://klingai.com" target="_blank"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/kling-color.svg" alt="Kling AI" title="Kling AI" width="40" height="40"/></a>&nbsp;
+  <a href="https://unsloth.ai" target="_blank"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/unsloth-color.svg" alt="Unsloth" title="Unsloth" width="40" height="40"/></a>&nbsp;
+  <a href="https://qwenlm.github.io" target="_blank"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/qwen-color.svg" alt="Qwen" title="Qwen" width="40" height="40"/></a>
 </p>
 </details>
 
@@ -129,17 +143,17 @@
 ## About Me
 
 <p align="center">
-  <img width="100%" src="assets/about.svg" alt="About me: building LLM apps, RAG pipelines and multi-agent systems; shipping MCP tools; grounded in ML, deep learning and NLP; writing on Medium" />
+  <img width="100%" src="assets/about.svg" alt="About me: building real-time voice agents, video generation pipelines and fine-tuned LLMs; writing on Medium" />
 </p>
 
 <details>
 <summary><b>What I work on</b></summary>
 <br/>
 
-- **LLM applications** that answer from your own documents, using retrieval-augmented generation (RAG) and vector search
-- **Multi-agent systems** with CrewAI and LangGraph that research, plan and act
-- **MCP servers and tools** that connect models to Gmail, Google Drive and other real data
-- **Classic ML and deep learning** for prediction, classification and NLP
+- **Voice AI**: real-time voice agents that chain speech-to-text, an LLM and text-to-speech with low latency
+- **Video generation**: text-to-video and image-to-video pipelines built on diffusion models
+- **Fine-tuning**: adapting open LLMs with LoRA and QLoRA so a small model does one job very well
+- **AI agents and multimodal AI**: systems that see, listen, reason and act on real data
 
 </details>
 
@@ -147,9 +161,9 @@
 <summary><b>Currently exploring</b></summary>
 <br/>
 
-- Fine-tuning open models (Llama, Mistral) for specific tasks
-- Cutting LLM cost and latency: caching, compact prompt formats, smaller models
-- Evaluating LLM output and building agents that can be trusted
+- Speech-to-speech models and voice agents that hold natural conversations
+- Open video generation models and controllable, consistent video
+- Efficient fine-tuning and evaluation of open models (Llama, Qwen, Mistral)
 
 </details>
 
