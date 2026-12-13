@@ -145,3 +145,7 @@
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random developer quote" />
 </p>
+
+<p align="center">
+  <a href="https://medium.com/@Shiv-D-Coder"><img alt="Follow me on Medium" src="https://img.shields.io/badge/Follow%20me%20on%20Medium-%40Shiv--D--Coder-0d1117?style=for-the-badge&logo=medium&logoColor=a78bfa&labelColor=161b22" height="36" /></a>
+</p>

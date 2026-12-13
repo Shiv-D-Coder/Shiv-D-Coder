@@ -3,10 +3,68 @@
 Edit the text below and run:  python assets/generate.py
 SVG animations (SMIL) play inside GitHub READMEs; scripts do not.
 """
+import json
+import os
+import re
+import urllib.request
 from pathlib import Path
 from xml.sax.saxutils import escape
 
 OUT = Path(__file__).parent
+README = OUT.parent / "README.md"
+USER = "Shiv-D-Coder"
+FEED = f"https://medium.com/feed/@{USER}"
+
+
+# ---------------------------------------------------------------- live data
+def fetch(url):
+    headers = {"User-Agent": "profile-readme-generator"}
+    if "api.github.com" in url and os.environ.get("GITHUB_TOKEN"):
+        headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=20) as r:
+        return r.read().decode("utf-8")
+
+
+def medium_posts(limit=5):
+    """[(title, link)] newest first; [] if Medium is unreachable."""
+    try:
+        xml = fetch(FEED)
+    except Exception as e:
+        print("medium feed unavailable:", e)
+        return []
+    posts = []
+    for item in re.findall(r"<item>(.*?)</item>", xml, re.S)[:limit]:
+        title = re.search(r"<title><!\[CDATA\[(.*?)\]\]>", item, re.S)
+        link = re.search(r"<link>(.*?)</link>", item)
+        if title and link:
+            posts.append((title.group(1).strip(), link.group(1).split("?")[0]))
+    return posts
+
+
+def github_stats():
+    """(repos, stars, followers) as strings; '-' where unavailable."""
+    try:
+        user = json.loads(fetch(f"https://api.github.com/users/{USER}"))
+        repos = json.loads(fetch(f"https://api.github.com/users/{USER}/repos?per_page=100&type=owner"))
+        stars = sum(r["stargazers_count"] for r in repos if not r["fork"])
+        return str(user["public_repos"]), str(stars), str(user["followers"])
+    except Exception as e:
+        print("github api unavailable:", e)
+        return "-", "-", "-"
+
+
+def update_readme_posts(posts):
+    if not posts:
+        return
+    lines = "\n".join(f"- [{t}]({l})" for t, l in posts)
+    text = README.read_text(encoding="utf-8")
+    new = re.sub(r"(<!-- BLOG-POST-LIST:START -->\n).*?(\n<!-- BLOG-POST-LIST:END -->)",
+                 lambda m: m.group(1) + lines + m.group(2), text, flags=re.S)
+    README.write_text(new, encoding="utf-8", newline="\n")
+
+
+def clip(s, n=68):
+    return s if len(s) <= n else s[: n - 3].rstrip() + "..."
 
 # Palette
 BG, PANEL, BORDER = "#0d1117", "#161b22", "#30363d"
@@ -18,7 +76,7 @@ SANS = "'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif"
 
 # ---------------------------------------------------------------- terminal
 PROMPT = "shiv@neural-lab:~$ "
-CYCLE = 22.0          # seconds per loop
+CYCLE = 28.0          # seconds per loop
 TYPE_SPEED = 0.045    # seconds per typed character
 CHAR_W = 9.0          # approx monospace glyph width at 15px
 
@@ -40,8 +98,10 @@ def grow(attr, start, end, full, t0, t1):
             f'keyTimes="0;{a};{b};0.97;1" dur="{CYCLE}s" repeatCount="indefinite"/>')
 
 
-def terminal():
-    # (kind, text, colour) ; kind: cmd | out | bar | blank
+def terminal(posts, stats):
+    repos, stars, followers = stats
+    latest = clip(posts[0][0]) if posts else "see medium.com/@Shiv-D-Coder"
+    # (kind, text, colour) ; kind: cmd | out | bar
     script = [
         ("cmd", "whoami", None),
         ("out", "Shiv Patel  //  AI / ML Engineer", CYAN),
@@ -54,6 +114,10 @@ def terminal():
         ("cmd", 'ask "what are you building?"', None),
         ("out", "> Retrieval pipelines, multi-agent systems and MCP tools", GREEN),
         ("out", "  that turn messy data into useful answers.", GREEN),
+        ("cmd", "gh profile --stats", None),
+        ("out", f"repos {repos}   |   stars {stars}   |   followers {followers}", CYAN),
+        ("cmd", "medium --latest", None),
+        ("out", f'"{latest}"', VIOLET),
     ]
     W, LH, TOP, LEFT = 880, 28, 70, 28
     H = TOP + LH * (len(script) + 1) + 12
@@ -181,6 +245,8 @@ def about():
 
 
 if __name__ == "__main__":
-    (OUT / "terminal.svg").write_text(terminal(), encoding="utf-8")
-    (OUT / "about.svg").write_text(about(), encoding="utf-8")
-    print("wrote terminal.svg, about.svg")
+    posts, stats = medium_posts(), github_stats()
+    (OUT / "terminal.svg").write_text(terminal(posts, stats), encoding="utf-8", newline="\n")
+    (OUT / "about.svg").write_text(about(), encoding="utf-8", newline="\n")
+    update_readme_posts(posts)
+    print(f"wrote terminal.svg, about.svg; {len(posts)} posts, stats {stats}")
