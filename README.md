@@ -7,21 +7,13 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Shiv-D-Coder&label=Profile%20Views&color=36BCF7&style=for-the-badge" alt="Profile views" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Shiv-D-Coder.Shiv-D-Coder&left_text=Profile%20Views&left_color=0f2027&right_color=36BCF7" height="28" alt="Profile views" />
   <a href="https://github.com/Shiv-D-Coder?tab=followers"><img src="https://img.shields.io/github/followers/Shiv-D-Coder?label=Followers&style=for-the-badge&color=36BCF7&labelColor=0f2027" alt="Followers" /></a>
   <a href="https://github.com/Shiv-D-Coder?tab=repositories"><img src="https://img.shields.io/github/stars/Shiv-D-Coder?affiliations=OWNER&label=Stars&style=for-the-badge&color=36BCF7&labelColor=0f2027" alt="Stars" /></a>
 </p>
 
 <p align="center">
   <img width="100%" src="assets/terminal.svg" alt="Animated terminal: Shiv Patel, Applied AI Engineer, focused on agentic AI, multimodal RAG, LLM inference, fine-tuning and EvalOps" />
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/shiv-patel-b9583a224"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=36bcf7" /></a>
-  <a href="https://medium.com/@Shiv-D-Coder"><img alt="Medium" src="https://img.shields.io/badge/Medium-0d1117?style=for-the-badge&logo=medium&logoColor=a78bfa" /></a>
-  <a href="https://www.kaggle.com/shivd24coder"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-0d1117?style=for-the-badge&logo=kaggle&logoColor=36bcf7" /></a>
-  <a href="https://twitter.com/shivpatel121596"><img alt="X / Twitter" src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=a78bfa" /></a>
-  <a href="mailto:shivtheworld@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=36bcf7" /></a>
 </p>
 
 ## `$ whoami`
@@ -267,3 +259,11 @@ I'm always glad to talk with engineers, researchers, founders and builders worki
 </p>
 
 <p align="center"><i>⭐ If you like any of my projects, drop a star — it keeps me building!</i></p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shiv-patel-b9583a224"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=36bcf7" /></a>
+  <a href="https://medium.com/@Shiv-D-Coder"><img alt="Medium" src="https://img.shields.io/badge/Medium-0d1117?style=for-the-badge&logo=medium&logoColor=a78bfa" /></a>
+  <a href="https://www.kaggle.com/shivd24coder"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-0d1117?style=for-the-badge&logo=kaggle&logoColor=36bcf7" /></a>
+  <a href="https://twitter.com/shivpatel121596"><img alt="X / Twitter" src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=a78bfa" /></a>
+  <a href="mailto:shivtheworld@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=36bcf7" /></a>
+</p>
