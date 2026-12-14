@@ -18,11 +18,19 @@
 
 ## `$ whoami`
 
-I'm an **Applied AI Engineer** who designs, ships and operates AI systems in production: agentic workflows, multimodal retrieval, self-hosted LLM inference, and the evaluation and security layers that keep them reliable.
+I'm an **Applied AI Engineer and researcher** who designs, ships and operates AI systems in production: agentic workflows, multimodal retrieval, self-hosted LLM inference, and the evaluation and security layers that keep them reliable.
+
+I sit between **research and engineering**: I read and reproduce papers, test the ideas against real workloads, and turn the ones that hold up into production systems, like TurboQuant-inspired 2-bit KV-cache compression for self-hosted inference, or multimodal retrieval over engineering diagrams. I was selected for **Google exploreCSR 2024**'s AI research mentorship cohort.
 
 I work across the full AI engineering lifecycle, from model research and retrieval design to GPU inference, observability and red teaming, for teams in the US and India. Much of my recent work runs on **locally deployed models on on-prem GPUs**, where data privacy, latency and cost all matter at once.
 
-**How I work:** understand the problem &rarr; design the system &rarr; build &rarr; measure &rarr; optimize &rarr; ship.
+**Research interests:** efficient inference, multimodal retrieval, reliable agents, and LLM evaluation and safety.
+
+**How I work:** read the research &rarr; understand the problem &rarr; design the system &rarr; build &rarr; measure &rarr; optimize &rarr; ship.
+
+<p align="center">
+  <img width="100%" src="assets/about.svg" alt="About me: building agentic systems, grounding LLMs with multimodal RAG and knowledge graphs, serving open-weight LLMs on GPUs, and hardening models with evals, red teaming and guardrails" />
+</p>
 
 ## `$ engineering.focus`
 
@@ -75,29 +83,80 @@ I work across the full AI engineering lifecycle, from model research and retriev
 
 ## `$ selected.work`
 
-**01. Multimodal AI over engineering diagrams, fully on-prem**<br/>
-Natural-language querying over circuit diagrams, running entirely on locally deployed models on on-prem GPUs for data sovereignty. A computer-vision pipeline (OpenCV + SAM) converts schematics into Cypher graphs, so engineers can query a Neo4j knowledge graph in plain English.<br/>
-<sub><code>OpenCV</code> <code>SAM</code> <code>Neo4j</code> <code>vLLM</code> <code>Multimodal RAG</code></sub>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**02. High-throughput self-hosted LLM inference**<br/>
-vLLM on self-managed NVIDIA GPUs with multi-GPU load balancing for real-time workloads. Applied 2-bit KV-cache compression (inspired by TurboQuant) to cut memory use while raising token throughput and lowering latency.<br/>
-<sub><code>vLLM</code> <code>NVIDIA GPUs</code> <code>Quantization</code> <code>KV-cache compression</code></sub>
+<img src="https://img.shields.io/badge/01-Multimodal_%C2%B7_On--prem-36bcf7?style=for-the-badge&labelColor=0d1117" alt="01 Multimodal, on-prem" />
 
-**03. Production agentic copilots**<br/>
-A personalized AI copilot built on LangGraph with hybrid retrieval (BM25 + vector search) over Milvus / Zilliz Cloud, plus multi-agent workflows with tool integration and fallback strategies that keep running when a model or API fails.<br/>
-<sub><code>LangGraph</code> <code>Hybrid RAG</code> <code>Milvus</code> <code>BM25</code> <code>Guardrails</code></sub>
+**Multimodal AI over engineering diagrams**
 
-**04. Automated code review with MCP**<br/>
-A custom MCP-based code-review system using SSE client-server communication, wired into GitHub Actions CI/CD for safe automated review and merge, deployed with Docker on Google Cloud Run.<br/>
-<sub><code>MCP</code> <code>SSE</code> <code>GitHub Actions</code> <code>Cloud Run</code> <code>Docker</code></sub>
+Natural-language querying over circuit diagrams, running entirely on locally deployed models on on-prem GPUs for data sovereignty. A computer-vision pipeline (OpenCV + SAM) converts schematics into Cypher graphs, so engineers can query a Neo4j knowledge graph in plain English.
 
-**05. LLM evaluation, red teaming and observability**<br/>
-Led red teaming with Strix and DeepTeam (prompt injection, jailbreaks) and hardened models with guardrails and input/output validation. Built an EvalOps pipeline on Weights & Biases with BERTopic topic modeling and response scoring, and cut token usage through context optimization. Latency, token usage and system health are monitored with Langfuse, Prometheus and Grafana.<br/>
-<sub><code>DeepTeam</code> <code>Strix</code> <code>Weights &amp; Biases</code> <code>BERTopic</code> <code>Langfuse</code> <code>Grafana</code></sub>
+<img src="https://img.shields.io/badge/OpenCV-0d1117?style=flat-square&logo=opencv&logoColor=36bcf7" alt="OpenCV" /> <img src="https://img.shields.io/badge/SAM-0d1117?style=flat-square&logo=meta&logoColor=36bcf7" alt="SAM" /> <img src="https://img.shields.io/badge/Neo4j-0d1117?style=flat-square&logo=neo4j&logoColor=36bcf7" alt="Neo4j" /> <img src="https://img.shields.io/badge/vLLM-0d1117?style=flat-square" alt="vLLM" />
 
-**06. Multilingual RAG assistant (research)**<br/>
-A WhatsApp RAG chatbot in English and Bangla serving 2,000+ users, with 20% higher response accuracy and 15% faster responses.<br/>
-<sub><code>RAG</code> <code>Multilingual NLP</code> <code>WhatsApp</code></sub>
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/02-Inference_%C2%B7_Research-a78bfa?style=for-the-badge&labelColor=0d1117" alt="02 Inference, research" />
+
+**High-throughput self-hosted LLM inference**
+
+vLLM on self-managed NVIDIA GPUs with multi-GPU load balancing for real-time workloads. Applied 2-bit KV-cache compression (inspired by TurboQuant) to cut memory use while raising token throughput and lowering latency.
+
+<img src="https://img.shields.io/badge/vLLM-0d1117?style=flat-square" alt="vLLM" /> <img src="https://img.shields.io/badge/NVIDIA_GPUs-0d1117?style=flat-square&logo=nvidia&logoColor=a78bfa" alt="NVIDIA GPUs" /> <img src="https://img.shields.io/badge/Quantization-0d1117?style=flat-square" alt="Quantization" /> <img src="https://img.shields.io/badge/KV--cache-0d1117?style=flat-square" alt="KV-cache compression" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/03-Agents_%C2%B7_Retrieval-a78bfa?style=for-the-badge&labelColor=0d1117" alt="03 Agents, retrieval" />
+
+**Production agentic copilots**
+
+A personalized AI copilot built on LangGraph with hybrid retrieval (BM25 + vector search) over Milvus / Zilliz Cloud, plus multi-agent workflows with tool integration and fallback strategies that keep running when a model or API fails.
+
+<img src="https://img.shields.io/badge/LangGraph-0d1117?style=flat-square&logo=langgraph&logoColor=a78bfa" alt="LangGraph" /> <img src="https://img.shields.io/badge/Milvus-0d1117?style=flat-square&logo=milvus&logoColor=a78bfa" alt="Milvus" /> <img src="https://img.shields.io/badge/Hybrid_RAG-0d1117?style=flat-square" alt="Hybrid RAG" /> <img src="https://img.shields.io/badge/Guardrails-0d1117?style=flat-square" alt="Guardrails" />
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/04-MCP_%C2%B7_CI%2FCD-36bcf7?style=for-the-badge&labelColor=0d1117" alt="04 MCP, CI/CD" />
+
+**Automated code review with MCP**
+
+A custom MCP-based code-review system using SSE client-server communication, wired into GitHub Actions CI/CD for safe automated review and merge, deployed with Docker on Google Cloud Run.
+
+<img src="https://img.shields.io/badge/MCP-0d1117?style=flat-square&logo=modelcontextprotocol&logoColor=36bcf7" alt="MCP" /> <img src="https://img.shields.io/badge/GitHub_Actions-0d1117?style=flat-square&logo=githubactions&logoColor=36bcf7" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Cloud_Run-0d1117?style=flat-square&logo=googlecloud&logoColor=36bcf7" alt="Cloud Run" /> <img src="https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=36bcf7" alt="Docker" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/05-Evals_%C2%B7_Safety-36bcf7?style=for-the-badge&labelColor=0d1117" alt="05 Evals, safety" />
+
+**LLM evaluation, red teaming and observability**
+
+Led red teaming with Strix and DeepTeam (prompt injection, jailbreaks) and hardened models with guardrails and input/output validation. Built an EvalOps pipeline on Weights & Biases with BERTopic topic modeling and response scoring, and cut token usage through context optimization. Latency, token usage and system health are monitored with Langfuse, Prometheus and Grafana.
+
+<img src="https://img.shields.io/badge/DeepTeam-0d1117?style=flat-square" alt="DeepTeam" /> <img src="https://img.shields.io/badge/W%26B-0d1117?style=flat-square&logo=weightsandbiases&logoColor=36bcf7" alt="Weights and Biases" /> <img src="https://img.shields.io/badge/Langfuse-0d1117?style=flat-square" alt="Langfuse" /> <img src="https://img.shields.io/badge/Grafana-0d1117?style=flat-square&logo=grafana&logoColor=36bcf7" alt="Grafana" />
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/06-Research_%C2%B7_NLP-a78bfa?style=for-the-badge&labelColor=0d1117" alt="06 Research, NLP" />
+
+**Multilingual RAG assistant**
+
+A WhatsApp RAG chatbot in English and Bangla serving 2,000+ users, with 20% higher response accuracy and 15% faster responses.
+
+<img src="https://img.shields.io/badge/RAG-0d1117?style=flat-square" alt="RAG" /> <img src="https://img.shields.io/badge/Multilingual_NLP-0d1117?style=flat-square" alt="Multilingual NLP" /> <img src="https://img.shields.io/badge/WhatsApp-0d1117?style=flat-square&logo=whatsapp&logoColor=a78bfa" alt="WhatsApp" />
+
+</td>
+</tr>
+</table>
 
 <details>
 <summary><b>Open-source projects</b></summary>
@@ -251,11 +310,5 @@ I'm always glad to talk with engineers, researchers, founders and builders worki
 </p>
 
 <p align="center"><b>BUILD &middot; EXPERIMENT &middot; EVALUATE &middot; SHIP</b></p>
-
-## About Me
-
-<p align="center">
-  <img width="100%" src="assets/about.svg" alt="About me: building agentic systems, grounding LLMs with multimodal RAG and knowledge graphs, serving open-weight LLMs on GPUs, and hardening models with evals, red teaming and guardrails" />
-</p>
 
 <p align="center"><i>⭐ If you like any of my projects, drop a star — it keeps me building!</i></p>
